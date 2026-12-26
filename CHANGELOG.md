@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- **Dependencies**: `treaty>=1.0.0,<2` instead of `>=1.0.0rc12,<1.1`; treaty 1.2.0, which the lock file moves to, masks credentials, such as cookies and tokens, in library logs, printed text and crash messages
+
 ## [0.5.0] - 2026-10-06
 
 ### Added
